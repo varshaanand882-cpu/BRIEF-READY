@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BriefReady · Freelancer Workspace</title><link rel="stylesheet" href="style.css"></head><body>
+<aside><h2>⚡ BriefReady</h2><nav>
+<a href="#home">🏠 Dashboard</a><a href="#new">✨ New review</a><a href="#results">🔍 Analysis</a><a href="#brief">📄 Brief</a><a href="#questions">💬 Questions</a><a href="#history">🗂 Projects</a><a href="#profile">👤 Profile</a></nav></aside>
+<main>
+<section id="home" class="page">
+<div class="hero"><div><h1 id="hello">Stop guessing.<br><span>Start building.</span></h1><p>Your scoping desk for client requests.</p><a class="btn main" href="#new">✨ New review</a></div>
+<svg viewBox="0 0 220 160" aria-label="Freelancer working at a laptop"><circle class="glow" cx="125" cy="85" r="55" fill="#7c5cff33"/><circle cx="62" cy="45" r="19" fill="#c4b5fd"/><path d="M35 125q0-58 30-58t30 58z" fill="#6d4aff"/><path class="arm" d="M70 90l38 24" stroke="#c4b5fd" stroke-width="10" stroke-linecap="round"/><path d="M108 65h65l-8 50h-57z" fill="#22d3ee"/><path class="code" d="M120 78h38M118 90h28M117 102h35" stroke="#06202a" stroke-width="4"/><path d="M20 125h185M40 125v30M185 125v30" stroke="#64748b" stroke-width="6"/></svg></div>
+<div class="grid" id="stats"></div></section>
+<section id="new" class="page"><h1>New review</h1>
+<input id="title" placeholder="Project name (e.g. Skincare shop)">
+<textarea id="input" rows="8" maxlength="8000" placeholder="Paste the client's message. Press Ctrl+Enter to analyze."></textarea>
+<button id="analyze" class="main">✨ Analyze</button><button id="sample">🧪 Sample</button><button id="clear">🆕 Start fresh</button></section>
+<section id="results" class="page"><h1>Analysis</h1>
+<div class="panel"><b id="score">Nothing analysed yet.</b><progress id="bar" max="100" value="0"></progress><p id="change"></p></div>
+<div id="original" class="panel"></div><div id="warnings"></div>
+<div id="filters"><button data-f="">All</button><button data-f="Confirmed">✅ Confirmed</button><button data-f="Unclear">🟡 Unclear</button><button data-f="Missing">🔴 Missing</button><button data-f="Unverified">⚪ Unverified</button></div>
+<div id="items" class="grid"></div>
+<textarea id="reply" rows="3" placeholder="Paste the client's reply to close the gaps"></textarea><button id="addReply" class="main">➕ Add reply and re-analyze</button></section>
+<section id="brief" class="page"><h1>Brief and checklist</h1><textarea id="briefText" rows="18"></textarea><button id="copyBrief">📋 Copy</button><button id="download">💾 Download</button></section>
+<section id="questions" class="page"><h1>Client questions</h1><textarea id="qText" rows="12"></textarea><button id="copyQ">📋 Copy</button><button id="whatsapp">🟢 WhatsApp</button><button id="email">✉️ Email</button></section>
+<section id="history" class="page"><h1>Saved projects</h1><p>Saved in this browser only.</p><div id="list" class="grid"></div></section>
+<section id="profile" class="page"><h1>Your profile</h1><input id="name" placeholder="Your name"><input id="role" placeholder="Your role (e.g. Web designer)"><button id="save" class="main">💾 Save profile</button><p>Your name signs the client questions.</p><p><b>Team IDEAFORGE:</b> Varsha A · Susil Sathiswaran B · Varsha V · Vinotha S</p></section>
+<footer>AI can make mistakes. Confirm with your client. Don't paste private data.</footer></main>
+<div id="status" role="status"></div><script src="app.js"></script></body></html>
